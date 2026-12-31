@@ -22,7 +22,6 @@ I enjoy connecting ideas, systems and technologies — from practical developer 
 | Project | What it explores |
 | :--- | :--- |
 | **[AI Podcast](https://github.com/matteocollina/ai-podcast)** | An automated podcast production pipeline: news sourcing, AI-written scripts, narration and publishing.<br/><sub>Node.js · OpenAI · ElevenLabs · Buzzsprout</sub> |
-| **[HubSpot Theme Preview](https://github.com/matteocollina/hs-theme-multi-user)** | A developer workflow for previewing HubSpot CMS themes in isolated draft pages.<br/><sub>HubSpot CLI · Shell · HubL</sub> |
 | **[Music AI](https://github.com/matteocollina/music-ai)** | A desktop experiment bringing together web interfaces and music technology.<br/><sub>Tauri · React · TypeScript · Tone.js</sub> |
 | **[Get Genre](https://github.com/matteocollina/get-genre)** | A music genre classification research project, with audio analysis and dataset tooling.<br/><sub>Python · Audio analysis · MongoDB</sub> |
 | **[Planning Poker](https://github.com/matteocollina/planning-poker)** | A customizable mobile application for planning poker.<br/><sub>Flutter · Dart</sub> |
